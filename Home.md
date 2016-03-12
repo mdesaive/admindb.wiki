@@ -1,6 +1,7 @@
 # Installation
 
 ## Create MySQL Database
+In MySQL execute commands like to following. Take care to adapt database name, user name and password to your needs.
 
     create database admindb;
     grant all privileges on admindb.* to django@localhost identified by 'my_user_pass';
