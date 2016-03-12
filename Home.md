@@ -1,13 +1,13 @@
-= Installation =
+# Installation
 
-== Create MySQL Database ==
+## Create MySQL Database
 
     create database admindb;
     grant all privileges on admindb.* to django@localhost identified by 'my_user_pass';
     quit
 
-== Prepare VirtualEnv ==
-=== Compile Python 3.5 ===
+## Prepare VirtualEnv
+### Compile Python 3.5
 
     sudo aptitude install sudo aptitude apt-file wget vim man zlib1g-dev libssl-dev openssl build-essential mysql-server libmysqlclient-dev python-virtualenv python3 python-pip python3-pip
 
@@ -19,31 +19,35 @@
     ./configure --prefix ~/opt/  --with-ensurepip=install
     make && make altinstall
 
-=== Update PIP Packages ===
+### Update PIP Packages
 
     sudo pip install -U pip
     sudo pip install -U virtualenv
 
-=== Create VirtualEnv ===
+### Create VirtualEnv
 
     virtualenv -p ~/opt/bin/python3.5 ~/dev/django-py35
     source ~/dev/django-py35/bin/activate
     pip install django django-bootstrap3 django-tables2 mysqlclient
 
-== Clone admindb GIT Repository ==
+## Clone admindb GIT Repository
 
    cd ~/dev/django-py35/projects/
    git clone https://github.com/mdesaive/admindb.git
 
-== Configure admindb ==
+## Configure admindb
     
     cp -p admindb/admindb/settings_secret.py.template admindb/admindb/settings_secret.py
 
 Edit admindb/admindb/settings_secret.py
 
-== Start Django Testserver ==
+## Start Django Testserver
 
     source ~/dev/django-py35/bin/activate
     python ~/dev/django-py35/projects/admindb/admindb/manage.py runserver 0.0.0.0:8000
+
+## Connect to Django Testserver
+
+Connect to http://localhost:8000/admin/
 
 
