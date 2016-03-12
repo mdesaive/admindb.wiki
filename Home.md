@@ -33,8 +33,8 @@ In MySQL execute commands like to following. Take care to adapt database name, u
 
 ## Clone admindb GIT Repository
 
-   cd ~/dev/django-py35/projects/
-   git clone https://github.com/mdesaive/admindb.git
+    cd ~/dev/django-py35/projects/
+    git clone https://github.com/mdesaive/admindb.git
 
 ## Configure admindb
     
