@@ -42,10 +42,18 @@ In MySQL execute commands like to following. Take care to adapt database name, u
 
 Edit admindb/admindb/settings_secret.py
 
+### Apply Migrations
+    
+    (source ~/dev/django-py35/bin/activate)
+    cd ~/dev/django-py35/projects/admindb-medneo/admindb 
+    python manage.py migrate
+
+
 ## Start Django Testserver
 
-    source ~/dev/django-py35/bin/activate
-    python ~/dev/django-py35/projects/admindb/admindb/manage.py runserver 0.0.0.0:8000
+    (source ~/dev/django-py35/bin/activate)
+    cd ~/dev/django-py35/projects/admindb-medneo/admindb
+    python manage.py runserver 0.0.0.0:8000
 
 ## Connect to Django Testserver
 
