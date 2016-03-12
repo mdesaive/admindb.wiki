@@ -48,6 +48,9 @@ Edit admindb/admindb/settings_secret.py
     cd ~/dev/django-py35/projects/admindb-medneo/admindb 
     python manage.py migrate
 
+### Create Superuser
+    
+    python manage.py createsuperuser
 
 ## Start Django Testserver
 
